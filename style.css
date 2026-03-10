@@ -1,0 +1,62 @@
+body{
+margin:0;
+font-family:Arial;
+background:#e9edf3;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+background:white;
+}
+
+.logo{
+font-weight:bold;
+color:#3b6df6;
+}
+
+nav a{
+text-decoration:none;
+margin-left:20px;
+color:#333;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#3b6df6;
+}
+
+.home{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px;
+}
+
+.home h1{
+font-size:50px;
+}
+
+.btn{
+display:inline-block;
+padding:10px 20px;
+background:#3b6df6;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+.about{
+background:white;
+padding:60px;
+}
+
+.section{
+padding:60px;
+}
+
+img{
+width:300px;
+}
